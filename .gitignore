@@ -33,3 +33,9 @@ nosetests.xml
 .mr.developer.cfg
 .project
 .pydevproject
+
+# Editors & backlog
+*.orig
+*~
+config.bat
+node_modules
